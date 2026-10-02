@@ -27,4 +27,6 @@ Mobile testing - Each page renders properly and all links still work. In the sho
 <img width="750"  alt="image" src="https://github.com/user-attachments/assets/ada6c319-d8d6-4f6b-8353-69930dcd8696" />
 <br/>
 
+[Create Account Video](https://youtu.be/jjk9iYPgZDo)
+
 
