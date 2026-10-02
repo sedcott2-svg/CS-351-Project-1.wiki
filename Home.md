@@ -29,4 +29,12 @@ Mobile testing - Each page renders properly and all links still work. In the sho
 
 [Create Account Video](https://youtu.be/jjk9iYPgZDo)
 
+<br/>
+<br/>
+Templates and other code:
+The base idea of the shop is a reference to the video game Warframe created by Digital extremes. Source for information (images, descriptions) was gathered from the Official Warframe Wiki Page: 
 
+[page](https://wiki.warframe.com/)
+
+<br/>
+I did utilize copilot for certain elements of the website. When it comes to formatting, original content descriptions(Home Page), and layout, I wrote this myself. When it comes to elements I am unfamiliar with, I had copilot help me out. Specific examples of this are the account creation. I was unfamiliar with out to make it so that the email, password, username would be a required field. This would also extend to the street field but differently. When a street is entered the rest of the fields underneath would need to be filled out as well. All the {createAccountErrors... were written with the help of copilot. I also used copilot to edit the .json file as to not waste time copy and pasting names for the .png's. I also had help with formatting images, specifically the .svg's for the polarities. Once I understood how each of these worked, if these elements needed to be used in other places I then wrote that myself. Orginally the way the website is divided up with large side margins was from Lab 5.1 part b. 
