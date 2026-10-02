@@ -32,6 +32,7 @@ Mobile testing - Each page renders properly and all links still work. In the sho
 <br/>
 <br/>
 Templates and other code:
+<br/>
 The base idea of the shop is a reference to the video game Warframe created by Digital extremes. Source for information (images, descriptions) was gathered from the Official Warframe Wiki Page: 
 
 [page](https://wiki.warframe.com/)
