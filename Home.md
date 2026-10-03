@@ -19,7 +19,8 @@ Product Detail View tested - Drop down menu for selecting type of warframe works
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/8746a404-d853-4cd4-ae73-0ad3d3e471dd" />
 <br/>
 Cart View tested - each product can be added to the cart with the polarity chosen
--
+<br/>
+<br/>
 Mobile testing - Each page renders properly and all links still work. In the shop page when emulating mobile/lowering the resolution, once space has run out(minimum value is reached for the display size), columns are removed and each product card is rearranged. In Firefox, while emulating an iPhone, it shows exactly 1 column with all product cards(as the resolution width reaches 520px the grid is reordered to only display 1 column) When on desktop the max amount of columns is 4, seeing as the resolution has a minimum width of 901px.
 <br/>
 <img width="750"  alt="image" src="https://github.com/user-attachments/assets/6a593c9f-f837-4eda-9685-2f7369dd4390" />
@@ -38,4 +39,4 @@ The base idea of the shop is a reference to the video game Warframe created by D
 [page](https://wiki.warframe.com/)
 
 <br/>
-I did utilize copilot for certain elements of the website. When it comes to formatting, original content descriptions(Home Page), and layout, I wrote this myself. When it comes to elements I am unfamiliar with, I had copilot help me out. Specific examples of this are the account creation. I was unfamiliar with how to make it so that the email, password, username would be a required field. This would also extend to the street field but differently. When a street is entered the rest of the fields underneath would need to be filled out as well. All the {createAccountErrors... were written with the help of copilot. I also used copilot to edit the .json file as to not waste time copy and pasting names for the .png's. I also had help with formatting images, specifically the .svg's for the polarities. Once I understood how each of these worked, if these elements needed to be used in other places I then wrote that myself. Orginally the way the website is divided up with large side margins was from Lab 5.1 part b. 
+I did utilize copilot for certain elements of the website. When it comes to formatting, original content descriptions(Home Page), and layout, I wrote this myself. When it comes to elements I am unfamiliar with, I had copilot help me out. I was unfamiliar with how to make it so that the email, password, username would be a required field. This would also extend to the street field but differently. When a street is entered the rest of the fields underneath would need to be filled out as well. All the {createAccountErrors... were written with the help of copilot. I also used copilot to edit the .json file as to not waste time copy and pasting names for the .png's. I also had help with formatting images, specifically the .svg's for the polarities. Once I understood how each of these worked, if these elements needed to be used in other places I then wrote that myself. Orginally the way the website is divided up with large side margins was from Lab 5.1 part b. 
